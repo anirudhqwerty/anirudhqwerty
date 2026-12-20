@@ -60,18 +60,6 @@ In review: [Caveman #1542](https://github.com/JuliusBrussee/caveman/pull/1542) �
 
 <br>
 
-## Selected projects
-
-**[Charcha](https://charcha.tv)** — Video streaming and creator platform with on-demand video, Shorts and live streams across web, Android and iOS. I work across the transcoding and playback pipeline, live streaming, moderation and the mobile apps.
-
-**[My GTN](https://mygtn.in)** — Digital visiting cards and QR-based networking, with event management: stall visits and attendance captured in real time from QR scans.
-
-**[Share Meal](https://github.com/anirudhqwerty/share-meal)** — Food redistribution app for listing and collecting surplus meals. Expo app with location-aware pickups and push notifications, backed by Supabase Postgres.
-
-**[Resume Parser API](https://github.com/anirudhqwerty/resume-parser-api)** — FastAPI service that extracts structured data from PDF and DOCX resumes and answers questions about candidates with an LLM.
-
-<br>
-
 ## Contact
 
 [therealanirudhsharma@gmail.com](mailto:therealanirudhsharma@gmail.com) · [GitHub](https://github.com/anirudhqwerty)
