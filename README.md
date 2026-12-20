@@ -23,7 +23,7 @@ Merged upstream
 | :-- | :-- | :-- |
 | **Impeccable** | Opt-in Vue component preview and accept support in live mode, matching the existing React flow | [#1169](https://github.com/pbakaus/impeccable/pull/1169) |
 | **Obscura** | Ship the MSVC runtime DLLs the Windows release binaries depend on, with a check that walks their imports | [#1492](https://github.com/h4ckf0r0day/obscura/pull/1492) |
-| **Caveman** | Codex conformance CI: pinned Codex versions and routing checks on GitHub runners; whitespace-safe OpenCode config paths | [7 commits](https://github.com/JuliusBrussee/caveman/commits/main/?author=anirudhqwerty) |
+| **Caveman** | Codex conformance CI: pinned Codex versions and routing checks on GitHub runners; whitespace-safe OpenCode config paths | [7&nbsp;commits](https://github.com/JuliusBrussee/caveman/commits/main/?author=anirudhqwerty) |
 | **Claude-Mem** | Start Work View only after database initialization and migrations finish | [#5157](https://github.com/thedotmack/claude-mem/pull/5157) |
 | **Claude-Mem** | Resolve a usable Python 3 interpreter on Windows (`python3`, `python`, `py -3`) | [#5045](https://github.com/thedotmack/claude-mem/pull/5045) |
 | **Homepage** | Preserve `$` sequences in environment and file secrets during substitution | [#7242](https://github.com/gethomepage/homepage/pull/7242) |
@@ -49,7 +49,7 @@ In review: [Caveman #1542](https://github.com/JuliusBrussee/caveman/pull/1542) â
 
 ## Tech stack
 
-| | |
+| Area | Tools |
 | :-- | :-- |
 | **Languages** | TypeScript, JavaScript, SQL, Python, Java, C++ |
 | **Mobile and frontend** | React Native, Expo, React, Next.js |
